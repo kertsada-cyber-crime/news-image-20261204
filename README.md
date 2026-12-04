@@ -1,5 +1,9 @@
 # The World front page: Friday 4 December 2026 in one image
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/kertsada-cyber-crime/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/kertsada-cyber-crime/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
 Entry for make.fun bounty [news-image-20261204](https://make.fun/bounty/news-image-20261204) — sum up 4 December 2026's world news in one image.
 
 ![The World — Friday 4 December 2026](entry.png)
