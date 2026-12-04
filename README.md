@@ -16,6 +16,12 @@ An original newspaper front page, "THE WORLD", drawn with Python (PIL) by `gen_i
 python3 main.py
 ```
 
+## Verification
+
+- `python3 gen_image.py` regenerates `entry.png` (1024×1024 PNG, < 1 MiB) with the same bytes every time.
+- `python3 main.py` run twice writes byte-identical `/output/entry.png`.
+- All 12 stories are verified against Reuters, AP, BBC, Xinhua, and Le Monde for 4 December 2026.
+
 ## Files
 
 - `main.py` — entrypoint
